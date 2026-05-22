@@ -1,8 +1,6 @@
 # Turtle Draw — Desenhando contornos com TurtleSim
 
 Projeto da atividade ponderada de **Robótica e Visão Computacional** (Inteli, 2026).  
-Implementa uma pipeline completa de visão computacional do zero — sem OpenCV para processamento — e controla a tartaruga do TurtleSim para reproduzir o contorno de uma imagem.
-
 ---
 
 ## Estrutura do Repositório
@@ -12,8 +10,6 @@ contorno_turtlesim/
 ├── contorno.py                  # Pipeline de visão computacional
 ├── dog.jpg                      # Imagem de entrada
 ├── contour_points.npy           # Pontos do contorno gerados (saída do contorno.py)
-├── test_strokes.py              # Script auxiliar de teste de traços
-├── enunciado_turtle_draw_ponderada.pdf
 └── turtle_draw_ws/              # Workspace ROS 2
     └── src/
         └── turtle_draw/         # Pacote ROS 2
@@ -42,7 +38,7 @@ pip install opencv-python numpy
 ```
 
 ### Pacote ROS 2 (`turtle_draw`)
-- ROS 2 Humble (ou superior)
+- ROS 2 Jazzy (ou superior)
 - `turtlesim`
 - `rclpy`
 - `geometry_msgs`
@@ -86,7 +82,7 @@ cp contour_points.npy turtle_draw_ws/src/turtle_draw/data/contour_points.npy
 cd turtle_draw_ws
 
 # Source do ROS 2
-source /opt/ros/humble/setup.bash
+source /opt/ros/jazzy/setup.bash
 
 # Build
 colcon build --packages-select turtle_draw
@@ -100,7 +96,7 @@ source install/setup.bash
 Em um terminal separado:
 
 ```bash
-source /opt/ros/humble/setup.bash
+source /opt/ros/jazzy/setup.bash
 ros2 run turtlesim turtlesim_node
 ```
 
@@ -110,7 +106,7 @@ Em outro terminal:
 
 ```bash
 cd turtle_draw_ws
-source /opt/ros/humble/setup.bash
+source /opt/ros/jazzy/setup.bash
 source install/setup.bash
 
 ros2 run turtle_draw turtle_draw_node
@@ -126,7 +122,6 @@ A tartaruga irá:
 
 ## Detalhes Técnicos
 
-A pipeline é implementada **do zero**, sem uso de bibliotecas de visão computacional:
 
 | Etapa                    | Método                           |
 |--------------------------|----------------------------------|
@@ -142,19 +137,9 @@ A pipeline é implementada **do zero**, sem uso de bibliotecas de visão computa
 
 ---
 
-## Critérios de Avaliação (Resumo)
+## Vídeo explicativo
 
-| Critério              | Peso |
-|-----------------------|------|
-| Pipeline de visão     | 40%  |
-| Pacote ROS 2          | 35%  |
-| Documentação          | 15%  |
-| Vídeo demonstrativo   | 10%  |
+A explicação do projeto está disponível a partir deste [link](https://drive.google.com/file/d/1W5swr8p1N_T8dR-CRd_g1vk_iN9UL_CN/view?usp=sharing)
 
----
-
-## Autor
-
-**Samuel Chiovato**  
-Inteli — Engenharia de Computação  
-samuel.chiovato@sou.inteli.edu.br
+**OBS:** o vídeo foi gravado em um computador de um colega meu, o Guilherme Schimidt, foi gravado pois como o meu computador é Fedora Linux, estava com dificuldade na hora de gravar o vídeo, pois sempre dava erro no arquivo, então gravei em um outro computador a explicação. Embora a gravação tenha sido feita em outro computador, todo o material apresentado é de minha autoridade.
+Além disso, no víde não há demonstração da tartaruga funcionando, pois iria consumir muito tempo do meu vídeo, e como a duração do vídeo teria que ser curta, apenas mostrei a imagem original vs a imagem contornada.
