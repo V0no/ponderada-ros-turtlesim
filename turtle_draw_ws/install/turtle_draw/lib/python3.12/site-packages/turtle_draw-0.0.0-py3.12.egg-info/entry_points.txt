@@ -1,0 +1,2 @@
+[console_scripts]
+turtle_draw_node = turtle_draw.turtle_draw_node:main

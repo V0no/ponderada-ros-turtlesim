@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/turtle_draw/turtle_draw.egg-info/PKG-INFO
+writing dependency_links to ../../build/turtle_draw/turtle_draw.egg-info/dependency_links.txt
+writing entry points to ../../build/turtle_draw/turtle_draw.egg-info/entry_points.txt
+writing requirements to ../../build/turtle_draw/turtle_draw.egg-info/requires.txt
+writing top-level names to ../../build/turtle_draw/turtle_draw.egg-info/top_level.txt
+reading manifest file '../../build/turtle_draw/turtle_draw.egg-info/SOURCES.txt'
+writing manifest file '../../build/turtle_draw/turtle_draw.egg-info/SOURCES.txt'
+running build
+running build_py
+copying turtle_draw/turtle_draw_node.py -> /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/build/turtle_draw/build/lib/turtle_draw
+running install
+running install_lib
+copying /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/build/turtle_draw/build/lib/turtle_draw/turtle_draw_node.py -> /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/install/turtle_draw/lib/python3.12/site-packages/turtle_draw
+byte-compiling /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/install/turtle_draw/lib/python3.12/site-packages/turtle_draw/turtle_draw_node.py to turtle_draw_node.cpython-312.pyc
+running install_data
+copying data/contour_points.npy -> /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/install/turtle_draw/share/turtle_draw/data
+running install_egg_info
+removing '/home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/install/turtle_draw/lib/python3.12/site-packages/turtle_draw-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/turtle_draw/turtle_draw.egg-info to /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/install/turtle_draw/lib/python3.12/site-packages/turtle_draw-0.0.0-py3.12.egg-info
+running install_scripts
+Installing turtle_draw_node script to /home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/install/turtle_draw/lib/turtle_draw
+writing list of installed files to '/home/vono/Área de trabalho/Inteli/ponderadas/contorno_turtlesim/turtle_draw_ws/build/turtle_draw/install.log'

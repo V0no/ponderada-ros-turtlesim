@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: turtle-draw
+Version: 0.0.0
+Summary: Pacote ROS 2 para desenhar contornos no turtlesim.
+Maintainer: vono
+Maintainer-email: vono@example.com
+License: MIT
